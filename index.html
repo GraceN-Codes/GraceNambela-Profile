@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grace Nambela | Personal Profile</title>
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+  <header>
+    <h1>GRACE NAMBELA</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#hobbies">Hobbies</a>
+      <a href="#courses">Courses</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Profile ===== -->
+    <figure class="profile-figure">
+      <img src="profile2.jpg" alt="Photo of Grace Nambela" width="200" height="200">
+      <figcaption>GRACE NAMBELA &mdash; YEAR 3 CS STUDENT</figcaption>
+    </figure>
+
+    <article id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a third year Computer Science student with a strong foundation in the theoretical and practical
+        aspects of the field. My expertise spans a wide range of critical disciplines, including object oriented
+        programming (Java and C++), Parallel Processing, and Computer Communication. I have a deep interest in
+        the structural side of technology, particularly in database management and the logic behind Automata
+        and Compiler Computation. This rigorous coursework has equipped me with the ability to understand not
+        just how to write software, but how systems communicate and process data at a fundamental level.
+      </p>
+      <p>
+        Beyond the backend, I am passionate about web development, where I use HTML and CSS to transform
+        complex data into functional, user-friendly interfaces. My approach to problem-solving is heavily
+        informed by my background in Statistics, Discrete Mathematics, and Numerical Analysis, allowing me
+        to tackle development challenges with mathematical precision. I enjoy the process of
+        &ldquo;bridge-building&rdquo; &mdash; taking the complex logic of a database or an algorithm and
+        making it accessible through a clean web application. I am driven by a desire to build efficient,
+        scalable solutions that connect classroom theory with real-world impact.
+      </p>
+
+      <h3 id="hobbies">Hobbies &amp; Interests</h3>
+      <ul>
+        <li>Reading non-fiction</li>
+        <li>Cooking</li>
+        <li>Mentoring / Tutoring</li>
+        <li>Volunteering</li>
+        <li>Watching movies</li>
+      </ul>
+
+      <h3 id="courses">Top 3 Academic Courses</h3>
+      <ol>
+        <li>Data Communication and Parallel Processing (CS320)</li>
+        <li>Introduction to Web Programming (CS361)</li>
+        <li>Discrete Mathematics and Statistics (MA320)</li>
+      </ol>
+    </article>
+
+    <!-- ===== WEEK 9 TASKS ===== -->
+
+    <!-- Click Counter -->
+    <section>
+      <h3>Click Counter</h3>
+      <p>You've clicked: <span id="countDisplay">0</span> times</p>
+      <button id="countBtn">Click Me!</button>
+    </section>
+
+    <!-- Dark Mode Toggle -->
+    <section>
+      <h3>Theme Toggle</h3>
+      <button id="themeBtn"> Dark Mode</button>
+    </section>
+
+    <!-- Course List with Search -->
+    <section>
+      <h3>Course List</h3>
+      <input type="text" id="searchInput" placeholder="🔍 Search courses..." style="width:100%; padding:8px; margin-bottom:10px; border-radius:5px; border:1px solid #ccc;">
+      <ul id="courseList"></ul>
+      <button id="addCourseBtn">+ Add New Course</button>
+    </section>
+
+    <!-- Form Validation -->
+    <section>
+      <h3>Sign Up Form</h3>
+      <form id="signupForm">
+        <div style="margin-bottom:10px;">
+          <label for="nameInput">Name:</label><br>
+          <input type="text" id="nameInput" placeholder="Enter your name" style="width:100%; padding:8px; border-radius:5px; border:1px solid #ccc;">
+        </div>
+        <div style="margin-bottom:10px;">
+          <label for="emailInput">Email:</label><br>
+          <input type="email" id="emailInput" placeholder="Enter your email" style="width:100%; padding:8px; border-radius:5px; border:1px solid #ccc;">
+        </div>
+        <button type="submit" style="background:#7b2d8b; color:white; padding:10px 20px; border:none; border-radius:5px; cursor:pointer;">Sign Up</button>
+      </form>
+      <div id="formMessage" style="margin-top:10px; font-weight:600;"></div>
+    </section>
+
+    <!-- ===== WEEK 10 TASKS ===== -->
+
+    <!-- Fetch & Display Users -->
+    <section>
+      <h3> Users from API</h3>
+      <button id="loadUsersBtn">Load Users</button>
+      <div id="userList" class="card-grid"></div>
+    </section>
+
+    <!-- Products & Cart -->
+    <section>
+      <h3>Products from API</h3>
+      <button id="loadProductsBtn"> Load Products</button>
+      <div id="productList" class="card-grid"></div>
+      <div id="cartSummary" style="margin-top:1.5rem;"></div>
+    </section>
+
+  </main>
+
+  <aside id="contact">
+    <h3>Contact &amp; Links</h3>
+    <ul>
+      <li><a href="mailto:cbu.challenge@cbu.ac.zm">cbu.challenge@cbu.ac.zm</a> (CBU Email)</li>
+      <li><a href="mailto:nkumbunambelagrace@gmail.com">nkumbunambelagrace@gmail.com</a> (Gmail)</li>
+      <li>
+        <a href="https://www.linkedin.com/in/grace-nambela-222b65340" target="_blank" rel="noopener noreferrer">
+          LinkedIn Profile
+        </a>
+      </li>
+    </ul>
+
+    <h3>My Details</h3>
+    <dl>
+      <dt>Department</dt>
+      <dd>School of Information Communication and Technology</dd>
+      <dt>Year</dt>
+      <dd>2024</dd>
+      <dt>Programme</dt>
+      <dd>Computer Science</dd>
+      <dt>Student ID Number</dt>
+      <dd>23133449</dd>
+    </dl>
+  </aside>
+
+  <footer>
+    <p>&copy; 2024 Grace Nambela &mdash; <a href="mailto:cbu.challenge@cbu.ac.zm">cbu.challenge@cbu.ac.zm</a></p>
+  </footer>
+
+  <!-- Feedback Toast for Cart -->
+  <div id="feedbackMessage"></div>
+
+  <!-- Week 10 uses module type -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>
